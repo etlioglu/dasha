@@ -1,0 +1,21 @@
+[project]
+name = "dasha"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "H. Emre Etlioglu", email = "emre.etlioglu@sckcen.be" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pyyaml>=6.0.3",
+    "rich>=15.0.0",
+    "typer>=0.24.1",
+]
+
+[project.scripts]
+dasha = "dasha.main:main"
+
+[build-system]
+requires = ["uv_build>=0.9.22,<0.10.0"]
+build-backend = "uv_build"
